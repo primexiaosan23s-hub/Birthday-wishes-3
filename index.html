@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy 20th Birthday Arpita Dalai</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Loading Screen -->
+
+<section id="loadingScreen" class="screen active">
+
+<div class="glass">
+
+<h1>Preparing A Special Surprise...</h1>
+
+<div class="loaderBox">
+<div id="loaderBar"></div>
+</div>
+
+<h2 id="loadingPercent">0%</h2>
+
+</div>
+
+</section>
+
+<!-- Welcome Screen -->
+
+<section id="welcomeScreen" class="screen">
+
+<div class="glass">
+
+<h1>🎉 Happy Birthday 🎉</h1>
+
+<h1 class="name">
+ARPITA DALAI
+</h1>
+
+<h2>20th Birthday Celebration</h2>
+
+<p>
+
+Today is a day filled with happiness,
+dreams, friendship, memories and new beginnings.
+
+Welcome to a special birthday experience created
+especially for Arpita.
+
+</p>
+
+<button onclick="showCandleScreen()">
+Begin Celebration
+</button>
+
+</div>
+
+</section>
+
+<!-- Candle Screen -->
+
+<section id="candleScreen" class="screen">
+
+<div class="glass">
+
+<h1>Light The Birthday Candle</h1>
+
+<div id="candle" onclick="lightCandle()">
+🕯️
+</div>
+
+<div id="flameContainer"></div>
+
+</div>
+
+</section>
+
+<!-- Wish Screen -->
+
+<section id="wishScreen" class="screen">
+
+<div class="glass">
+
+<h1>Make A Wish</h1>
+
+<p>
+Close your eyes and make a wish...
+</p>
+
+<div id="countdown">
+3
+</div>
+
+</div>
+
+</section>
+
+<!-- Cake Screen -->
+
+<section id="cakeScreen" class="screen">
+
+<div class="glass">
+
+<h1>🎂 Birthday Cake 🎂</h1>
+
+<div id="cake">
+🎂
+</div>
+
+<p>
+A special cake for a special person.
+</p>
+
+<button onclick="showCakeCutScreen()">
+Continue
+</button>
+
+</div>
+
+</section>
+
+<!-- Cake Cutting -->
+
+<section id="cakeCutScreen" class="screen">
+
+<div class="glass">
+
+<h1>🔪 Cut The Cake</h1>
+
+<div id="cakeCutArea">
+
+<div id="bigCake">
+🎂
+</div>
+
+<div id="knife">
+🔪
+</div>
+
+</div>
+
+<button onclick="cutCake()">
+Cut Cake
+</button>
+
+</div>
+
+</section>
+
+<!-- Celebration -->
+
+<section id="celebrationScreen" class="screen">
+
+<div class="glass">
+
+<h1>🎉 Cake Cut Successfully 🎉</h1>
+
+<h2>Happy Birthday Arpita</h2>
+
+<button onclick="showGiftScreen()">
+Open Surprise Gift
+</button>
+
+</div>
+
+</section>
+
+<!-- Gift Screen -->
+
+<section id="giftScreen" class="screen">
+
+<div class="glass">
+
+<h1>🎁 A Surprise Gift</h1>
+
+<div id="giftBox" onclick="openGift()">
+🎁
+</div>
+
+<p>
+Tap the gift box to open it.
+</p>
+
+</div>
+
+</section>
+
+<!-- Accept Screen -->
+
+<section id="choiceScreen" class="screen">
+
+<div class="glass">
+
+<h1>Do You Accept This Gift?</h1>
+
+<button onclick="acceptGift()">
+Accept
+</button>
+
+<button id="denyButton">
+Deny
+</button>
+
+</div>
+
+</section>
+
+<!-- Memory Screen -->
+
+<section id="memoryScreen" class="screen">
+
+<div class="glass">
+
+<h1>✨ Beautiful Memories ✨</h1>
+
+<div id="memoryBox">
+📸
+</div>
+
+<p id="memoryText">
+Every friendship creates beautiful memories.
+</p>
+
+</div>
+
+</section>
+
+<!-- Birthday Letter -->
+
+<section id="letterScreen" class="screen">
+
+<div class="glass letterCard">
+
+<h1>💌 Birthday Letter</h1>
+
+<p id="typedLetter"></p>
+
+<button onclick="showFinalScreen()">
+Continue
+</button>
+
+</div>
+
+</section>
+
+<!-- Final Screen -->
+
+<section id="finalScreen" class="screen">
+
+<div class="glass finalCard">
+
+<h1>🎉 HAPPY 20TH BIRTHDAY 🎉</h1>
+
+<h1 class="name">
+ARPITA DALAI
+</h1>
+
+<p>
+
+May your life be filled with happiness,
+success, health, peace, adventure,
+beautiful memories and endless smiles.
+
+Keep shining.
+Keep dreaming.
+Keep inspiring.
+
+✨ Happy Birthday ✨
+
+</p>
+
+<button onclick="location.reload()">
+Celebrate Again
+</button>
+
+</div>
+
+</section>
+
+<!-- Particles -->
+
+<div id="balloons"></div>
+<div id="hearts"></div>
+<div id="fireworks"></div>
+<div id="confetti"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
